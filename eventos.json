@@ -396,61 +396,6 @@
           "flagUrl": ""
         },
         {
-          "name": "MLS",
-          "logo": "https://upload.wikimedia.org/wikipedia/en/c/c7/Major_League_Soccer_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Portland Timbers vs Dallas",
-              "league": "MLS",
-              "code": "MLS",
-              "time": "2026-11-28T22:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 76,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Portland Timbers",
-              "awayTeam": "Dallas",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Apple TV Español",
-                  "url": "https://streamxhd1.com/live1.php?stream=appletv6",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Bundesliga 2",
           "logo": "",
           "image": "",
@@ -1787,41 +1732,6 @@
           "background": "",
           "events": [
             {
-              "title": "Japón vs Brasil",
-              "league": "Amistoso Internacional Femenino",
-              "code": "FIFA",
-              "time": "2026-11-28T23:55:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 77,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Japón",
-              "awayTeam": "Brasil",
-              "homeLogo": "https://flagcdn.com/w320/jp.png",
-              "awayLogo": "https://flagcdn.com/w320/br.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Sportv 1 BR",
-                  "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Argentina vs Alemania",
               "league": "Amistoso Internacional Femenino",
               "code": "FIFA",
@@ -2372,71 +2282,6 @@
           "background": "",
           "events": [
             {
-              "title": "América vs Monterrey",
-              "league": "Liga MX",
-              "code": "LIGAMX",
-              "time": "2026-11-28T22:10:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 75,
-              "image": "",
-              "logo": "",
-              "homeTeam": "América",
-              "awayTeam": "Monterrey",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/227.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Canal 5 MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudnmx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Azteca 7",
-                  "url": "https://streamxhd1.com/live1.php?stream=azteca7",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Guadalajara vs Pachuca",
               "league": "Liga MX",
               "code": "LIGAMX",
@@ -2523,51 +2368,6 @@
                 {
                   "name": "TUDN USA",
                   "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Liga de Expansión MX",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "CA La Paz vs Atlético Morelia | Final",
-              "league": "Liga de Expansión MX",
-              "code": "LIGAMX",
-              "time": "2026-11-28T22:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 73,
-              "image": "",
-              "logo": "",
-              "homeTeam": "CA La Paz",
-              "awayTeam": "Atlético Morelia",
-              "homeLogo": "https://a.espncdn.com/guid/c6a0e36d-c3f5-3f04-93d8-1436cb1f6e9c/logos/default.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/221.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2753,121 +2553,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Chicago Bulls vs Indiana Pacers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 69,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Chicago Bulls",
-              "awayTeam": "Indiana Pacers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Milwaukee Bucks vs Oklahoma City Thunder",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 70,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Milwaukee Bucks",
-              "awayTeam": "Oklahoma City Thunder",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "NBA League Pass 4",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Houston Rockets vs Philadelphia 76ers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-28T20:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 72,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Houston Rockets",
-              "awayTeam": "Philadelphia 76ers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 5",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Cleveland Cavaliers vs Miami Heat",
               "league": "NBA",
@@ -3360,93 +3045,6 @@
       ]
     },
     {
-      "id": "boxing",
-      "name": "Boxing",
-      "icon": "🥊",
-      "leagues": [
-        {
-          "name": "ESPN KnockOut",
-          "logo": "https://stream04.lat/logs/BOX.png",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Isaac Guevara vs Alan León Mendoza",
-              "league": "ESPN KnockOut",
-              "code": "BOX",
-              "time": "2026-11-28T22:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 74,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Isaac Guevara",
-              "awayTeam": "Alan León Mendoza",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 240,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Riku Masuda vs Seiya Tsutsumi",
-              "league": "ESPN KnockOut",
-              "code": "BOX",
-              "time": "2026-11-29T03:15:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 78,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Riku Masuda",
-              "awayTeam": "Seiya Tsutsumi",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 240,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 4",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        }
-      ]
-    },
-    {
       "id": "motor",
       "name": "Motor",
       "icon": "🏎️",
@@ -3458,20 +3056,20 @@
           "background": "",
           "events": [
             {
-              "title": "GP Valencia – Moto3, Moto2 y MotoGP | Carrera",
+              "title": "GP Valencia – MotoGP | Carrera",
               "league": "MotoGP",
               "code": "MOTOGP",
-              "time": "2026-11-29T04:45:00-05:00",
+              "time": "2026-11-29 08:00",
               "timezone": "America/Lima",
               "agendaOrder": 79,
-              "image": "",
+              "image": "https://r2.thesportsdb.com/images/media/league/badge/gg3c201768486075.png/medium",
               "logo": "",
               "homeTeam": "GP Valencia",
               "awayTeam": "Moto3, Moto2 y MotoGP | Carrera",
               "homeLogo": "",
               "awayLogo": "",
               "imageMode": "",
-              "duration": 150,
+              "duration": 70,
               "extraTime": 0,
               "status": "",
               "note": "",
@@ -4277,5 +3875,5 @@
       ]
     }
   ],
-  "updated": "2026-11-28 22:43:20"
+  "updated": "2026-11-29 07:26:09"
 }
