@@ -6,96 +6,16 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Liga Ecuador",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Barcelona vs Aucas",
-              "league": "Liga Ecuador",
-              "code": "ECUA",
-              "time": "2026-11-28T16:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 50,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Barcelona",
-              "awayTeam": "Aucas",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6017.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Zapping EC",
-                  "url": "https://streamxhd1.com/live1.php?stream=zapping_ec",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Liga Paraguay",
           "logo": "",
           "image": "",
           "background": "",
           "events": [
             {
-              "title": "Sportivo Trinidense vs Deportivo Recoleta",
-              "league": "Liga Paraguay",
-              "code": "LIGAPY",
-              "time": "2026-11-28T18:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 54,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Sportivo Trinidense",
-              "awayTeam": "Deportivo Recoleta",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7466.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22517.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Tigo Sports",
-                  "url": "https://streamxhd1.com/live1.php?stream=tigo1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Cerro Porteño vs Guaraní",
               "league": "Liga Paraguay",
               "code": "LIGAPY",
-              "time": "2026-11-29T15:30:00-05:00",
+              "time": "2026-11-29 15:30",
               "timezone": "America/Lima",
               "agendaOrder": 129,
               "image": "",
@@ -112,7 +32,7 @@
               "servers": [
                 {
                   "name": "Tigo Sports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tigo1",
+                  "url": "https://streamxhd1.com/live1.php?stream=tigo1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -147,7 +67,7 @@
               "servers": [
                 {
                   "name": "Tigo Sports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tigo1",
+                  "url": "https://streamxhd1.com/live1.php?stream=tigo1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -182,7 +102,7 @@
               "servers": [
                 {
                   "name": "Tigo Sports 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tigo2",
+                  "url": "https://streamxhd1.com/live1.php?stream=tigo2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -207,51 +127,6 @@
           "background": "",
           "events": [
             {
-              "title": "Botafogo vs Bahia",
-              "league": "Brasileirão",
-              "code": "BRA",
-              "time": "2026-11-28T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 60,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Botafogo",
-              "awayTeam": "Bahia",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Sportv 1 BR",
-                  "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Premiere 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=premiere1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Coritiba vs Flamengo",
               "league": "Brasileirão",
               "code": "BRA",
@@ -272,7 +147,7 @@
               "servers": [
                 {
                   "name": "Premiere 1",
-                  "url": "https://stream04.lat/libre/live1.php?stream=premiere1",
+                  "url": "https://streamxhd1.com/live1.php?stream=premiere1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -307,7 +182,7 @@
               "servers": [
                 {
                   "name": "Premiere 3",
-                  "url": "https://stream04.lat/libre/live1.php?stream=premiere3",
+                  "url": "https://streamxhd1.com/live1.php?stream=premiere3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -342,7 +217,7 @@
               "servers": [
                 {
                   "name": "Prime Video",
-                  "url": "https://stream04.lat/libre/live1.php?stream=amazon1",
+                  "url": "https://streamxhd1.com/live1.php?stream=amazon1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -377,7 +252,7 @@
               "servers": [
                 {
                   "name": "Premiere 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=premiere2",
+                  "url": "https://streamxhd1.com/live1.php?stream=premiere2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -412,7 +287,7 @@
               "servers": [
                 {
                   "name": "Premiere 4",
-                  "url": "https://stream04.lat/libre/live1.php?stream=premiere4",
+                  "url": "https://streamxhd1.com/live1.php?stream=premiere4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -447,7 +322,7 @@
               "servers": [
                 {
                   "name": "Sportv 1 BR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=sporttvbr1",
+                  "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -457,7 +332,7 @@
                 },
                 {
                   "name": "Premiere 1",
-                  "url": "https://stream04.lat/libre/live1.php?stream=premiere1",
+                  "url": "https://streamxhd1.com/live1.php?stream=premiere1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -482,51 +357,6 @@
           "background": "",
           "events": [
             {
-              "title": "Santa Fe vs Atlético Nacional",
-              "league": "Liga Colombia",
-              "code": "COL",
-              "time": "2026-11-28T19:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 61,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Santa Fe",
-              "awayTeam": "Atlético Nacional",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Win Sports +",
-                  "url": "https://streamxhd1.com/live1.php?stream=winplus",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Independiente Medellín vs Once Caldas",
               "league": "Liga Colombia",
               "code": "COL",
@@ -547,7 +377,7 @@
               "servers": [
                 {
                   "name": "Win Sports +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=winplus",
+                  "url": "https://streamxhd1.com/live1.php?stream=winplus",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -571,146 +401,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Houston Dynamo vs San Jose Earthquakes",
-              "league": "MLS",
-              "code": "MLS",
-              "time": "2026-11-28T14:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 38,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Houston Dynamo",
-              "awayTeam": "San Jose Earthquakes",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Apple TV Español",
-                  "url": "https://streamxhd1.com/live1.php?stream=appletv2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Philadelphia Union vs New England",
-              "league": "MLS",
-              "code": "MLS",
-              "time": "2026-11-28T16:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 51,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Philadelphia Union",
-              "awayTeam": "New England",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Apple TV Español",
-                  "url": "https://streamxhd1.com/live1.php?stream=appletv3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Cincinnati vs Nashville SC",
-              "league": "MLS",
-              "code": "MLS",
-              "time": "2026-11-28T18:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 58,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Cincinnati",
-              "awayTeam": "Nashville SC",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Apple TV Español",
-                  "url": "https://streamxhd1.com/live1.php?stream=appletv4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Los Angeles FC vs St. Louis City",
-              "league": "MLS",
-              "code": "MLS",
-              "time": "2026-11-28T20:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 71,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Los Angeles FC",
-              "awayTeam": "St. Louis City",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Apple TV Español",
-                  "url": "https://streamxhd1.com/live1.php?stream=appletv5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Portland Timbers vs Dallas",
               "league": "MLS",
@@ -767,41 +457,6 @@
           "background": "",
           "events": [
             {
-              "title": "Osnabrück vs Hannover 96",
-              "league": "Bundesliga 2",
-              "code": "ALE",
-              "time": "2026-11-28T14:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 39,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Osnabrück",
-              "awayTeam": "Hannover 96",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2428.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Sports 2 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox2ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Greuther Fürth vs Arminia Bielefeld",
               "league": "Bundesliga 2",
               "code": "ALE",
@@ -822,7 +477,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney4",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -857,7 +512,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney5",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -892,7 +547,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney6",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney6",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -937,7 +592,7 @@
               "servers": [
                 {
                   "name": "FOX Sports 3 AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fox3ar",
+                  "url": "https://streamxhd1.com/live1.php?stream=fox3ar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -947,7 +602,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney3",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -972,81 +627,6 @@
           "background": "",
           "events": [
             {
-              "title": "Real Madrid vs Deportivo Alavés",
-              "league": "LaLiga",
-              "code": "ES",
-              "time": "2026-11-28T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 45,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Real Madrid",
-              "awayTeam": "Deportivo Alavés",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney26",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=espnar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN +",
-                  "url": "https://streamxhd1.com/live1.php?stream=espnplus2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN Deportes",
-                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Valencia vs Osasuna",
               "league": "LaLiga",
               "code": "ES",
@@ -1067,7 +647,7 @@
               "servers": [
                 {
                   "name": "DSports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1077,7 +657,7 @@
                 },
                 {
                   "name": "ESPN +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnplus1",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnplus1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1087,7 +667,7 @@
                 },
                 {
                   "name": "ESPN Deportes",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espndeportes",
+                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1122,7 +702,7 @@
               "servers": [
                 {
                   "name": "DSports Global",
-                  "url": "https://streamhdx.xyz/channel/?id=dsports",
+                  "url": "https://streamxhd.click/channel/?id=dsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1132,7 +712,7 @@
                 },
                 {
                   "name": "DSports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1142,7 +722,7 @@
                 },
                 {
                   "name": "ESPN +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnplus2",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnplus2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1152,7 +732,7 @@
                 },
                 {
                   "name": "ESPN Deportes",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espndeportes",
+                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1187,7 +767,7 @@
               "servers": [
                 {
                   "name": "DSports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1197,7 +777,7 @@
                 },
                 {
                   "name": "ESPN +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnplus3",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnplus3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1207,7 +787,7 @@
                 },
                 {
                   "name": "ESPN Deportes",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espndeportes",
+                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1242,7 +822,7 @@
               "servers": [
                 {
                   "name": "ESPN 3",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn3",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1252,7 +832,7 @@
                 },
                 {
                   "name": "ESPN 2 AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn2ar",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn2ar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1262,7 +842,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney2",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1272,7 +852,7 @@
                 },
                 {
                   "name": "ESPN +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnplus4",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnplus4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1282,7 +862,7 @@
                 },
                 {
                   "name": "ESPN Deportes",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espndeportes",
+                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1307,41 +887,6 @@
           "background": "",
           "events": [
             {
-              "title": "Real Valladolid vs Real Sociedad II",
-              "league": "LaLiga SmartBank",
-              "code": "ES",
-              "time": "2026-11-28T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 46,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Real Valladolid",
-              "awayTeam": "Real Sociedad II",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20983.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "LaLiga Hypermotion",
-                  "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Granada vs Ceuta",
               "league": "LaLiga SmartBank",
               "code": "ES",
@@ -1362,7 +907,7 @@
               "servers": [
                 {
                   "name": "LaLiga Hypermotion",
-                  "url": "https://stream04.lat/libre/live1.php?stream=laligahypermotion",
+                  "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1397,7 +942,7 @@
               "servers": [
                 {
                   "name": "LaLiga Hypermotion",
-                  "url": "https://stream04.lat/libre/live1.php?stream=laligahypermotion",
+                  "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1432,7 +977,7 @@
               "servers": [
                 {
                   "name": "LaLiga Hypermotion",
-                  "url": "https://stream04.lat/libre/live1.php?stream=laligahypermotion",
+                  "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1467,7 +1012,7 @@
               "servers": [
                 {
                   "name": "LaLiga Hypermotion",
-                  "url": "https://stream04.lat/libre/live1.php?stream=laligahypermotion",
+                  "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1492,61 +1037,6 @@
           "background": "",
           "events": [
             {
-              "title": "Internazionale vs Genoa",
-              "league": "Serie A",
-              "code": "IT",
-              "time": "2026-11-28T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 40,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Internazionale",
-              "awayTeam": "Genoa",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney21",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 5",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Telemundo",
-                  "url": "https://streamxhd1.com/live1.php?stream=telemundo",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Udinese vs Fiorentina",
               "league": "Serie A",
               "code": "IT",
@@ -1567,7 +1057,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney1",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1602,7 +1092,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney8",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney8",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1637,7 +1127,7 @@
               "servers": [
                 {
                   "name": "Universo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=universo",
+                  "url": "https://streamxhd1.com/live1.php?stream=universo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1647,7 +1137,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney25",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney25",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1682,7 +1172,7 @@
               "servers": [
                 {
                   "name": "ESPN",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1692,7 +1182,7 @@
                 },
                 {
                   "name": "ESPN AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnar",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1702,7 +1192,7 @@
                 },
                 {
                   "name": "Telemundo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=telemundo",
+                  "url": "https://streamxhd1.com/live1.php?stream=telemundo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1712,7 +1202,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney29",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney29",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1757,7 +1247,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney14",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney14",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1792,7 +1282,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney24",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney24",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1827,7 +1317,7 @@
               "servers": [
                 {
                   "name": "ESPN 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn2",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1837,7 +1327,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney26",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney26",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1882,7 +1372,7 @@
               "servers": [
                 {
                   "name": "ESPN",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1892,7 +1382,7 @@
                 },
                 {
                   "name": "ESPN AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnar",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1902,7 +1392,7 @@
                 },
                 {
                   "name": "Universo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=universo",
+                  "url": "https://streamxhd1.com/live1.php?stream=universo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1912,7 +1402,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney2",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1947,7 +1437,7 @@
               "servers": [
                 {
                   "name": "ESPN",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1957,7 +1447,7 @@
                 },
                 {
                   "name": "ESPN AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnar",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1967,7 +1457,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney10",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney10",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2002,7 +1492,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney11",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney11",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2037,7 +1527,7 @@
               "servers": [
                 {
                   "name": "Universo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=universo",
+                  "url": "https://streamxhd1.com/live1.php?stream=universo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2047,7 +1537,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney12",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney12",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2082,7 +1572,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney13",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney13",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2117,7 +1607,7 @@
               "servers": [
                 {
                   "name": "ESPN",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2127,7 +1617,7 @@
                 },
                 {
                   "name": "ESPN AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnar",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2137,7 +1627,7 @@
                 },
                 {
                   "name": "Telemundo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=telemundo",
+                  "url": "https://streamxhd1.com/live1.php?stream=telemundo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2147,7 +1637,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney23",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney23",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2172,156 +1662,6 @@
           "background": "",
           "events": [
             {
-              "title": "PSG vs Lorient",
-              "league": "Ligue 1",
-              "code": "FRA",
-              "time": "2026-11-28T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 41,
-              "image": "",
-              "logo": "",
-              "homeTeam": "PSG",
-              "awayTeam": "Lorient",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney22",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Le Havre vs Strasbourg",
-              "league": "Ligue 1",
-              "code": "FRA",
-              "time": "2026-11-28T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 42,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Le Havre",
-              "awayTeam": "Strasbourg",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney23",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Le Mans vs Lille",
-              "league": "Ligue 1",
-              "code": "FRA",
-              "time": "2026-11-28T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 43,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Le Mans",
-              "awayTeam": "Lille",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney24",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Nice vs Troyes",
-              "league": "Ligue 1",
-              "code": "FRA",
-              "time": "2026-11-28T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 44,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Nice",
-              "awayTeam": "Troyes",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney25",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Auxerre vs Olympique Marseille",
               "league": "Ligue 1",
               "code": "FRA",
@@ -2342,7 +1682,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney9",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney9",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2377,7 +1717,7 @@
               "servers": [
                 {
                   "name": "ESPN 4",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn4",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2387,7 +1727,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney22",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney22",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2422,7 +1762,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney30",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney30",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2502,7 +1842,7 @@
               "servers": [
                 {
                   "name": "LPF Play",
-                  "url": "https://stream04.lat/libre/live1.php?stream=lpfplay",
+                  "url": "https://streamxhd1.com/live1.php?stream=lpfplay",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2547,7 +1887,7 @@
               "servers": [
                 {
                   "name": "ESPN 4",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn4",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2557,7 +1897,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney7",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney7",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2592,7 +1932,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney15",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney15",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2627,92 +1967,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney27",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Copa Libertadores",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Palmeiras vs Estudiantes | Final",
-              "league": "Copa Libertadores",
-              "code": "LIB",
-              "time": "2026-11-28T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 47,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Palmeiras",
-              "awayTeam": "Estudiantes",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
                   "url": "https://streamxhd1.com/live1.php?stream=disney27",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "FOX Sports 1 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox1ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Telefe",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "M Liga Campeones",
-                  "url": "https://streamxhd1.com/live1.php?stream=mligacampeones",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2737,76 +1992,6 @@
           "background": "",
           "events": [
             {
-              "title": "Coquimbo Unido vs Deportes Limache",
-              "league": "Liga Chile",
-              "code": "CH",
-              "time": "2026-11-28T16:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 48,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Coquimbo Unido",
-              "awayTeam": "Deportes Limache",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19195.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "TNT Sports Chile",
-                  "url": "https://streamxhd1.com/live1.php?stream=tntsportschile",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Colo-Colo vs La Serena",
-              "league": "Liga Chile",
-              "code": "CH",
-              "time": "2026-11-28T18:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 59,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Colo-Colo",
-              "awayTeam": "La Serena",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2688.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4137.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "TNT Sports Chile",
-                  "url": "https://streamxhd1.com/live1.php?stream=tntsportschile",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Deportes Concepción vs Universidad de Chile",
               "league": "Liga Chile",
               "code": "CH",
@@ -2827,7 +2012,7 @@
               "servers": [
                 {
                   "name": "TNT Sports Chile",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tntsportschile",
+                  "url": "https://streamxhd1.com/live1.php?stream=tntsportschile",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2862,7 +2047,7 @@
               "servers": [
                 {
                   "name": "HBO Max",
-                  "url": "https://stream04.lat/libre/live1.php?stream=max1",
+                  "url": "https://streamxhd1.com/live1.php?stream=max1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2897,7 +2082,7 @@
               "servers": [
                 {
                   "name": "TNT Sports Chile",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tntsportschile",
+                  "url": "https://streamxhd1.com/live1.php?stream=tntsportschile",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2932,7 +2117,7 @@
               "servers": [
                 {
                   "name": "HBO Max",
-                  "url": "https://stream04.lat/libre/live1.php?stream=max1",
+                  "url": "https://streamxhd1.com/live1.php?stream=max1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2967,7 +2152,7 @@
               "servers": [
                 {
                   "name": "HBO Max",
-                  "url": "https://stream04.lat/libre/live1.php?stream=max2",
+                  "url": "https://streamxhd1.com/live1.php?stream=max2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3002,107 +2187,7 @@
               "servers": [
                 {
                   "name": "HBO Max",
-                  "url": "https://stream04.lat/libre/live1.php?stream=max3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Liga Guatemala",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Comunicaciones vs Xelajú",
-              "league": "Liga Guatemala",
-              "code": "GUA",
-              "time": "2026-11-28T16:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 49,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Comunicaciones",
-              "awayTeam": "Xelajú",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7257.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7259.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Primera B",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Deportes Quindío vs Boca Juniors de Cali",
-              "league": "Primera B",
-              "code": "COL",
-              "time": "2026-11-28T16:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 52,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Deportes Quindío",
-              "awayTeam": "Boca Juniors de Cali",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5487.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17372.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Win Sports",
-                  "url": "https://streamxhd1.com/live1.php?stream=winsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Win Sports +",
-                  "url": "https://streamxhd1.com/live1.php?stream=winplus",
+                  "url": "https://streamxhd1.com/live1.php?stream=max3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3127,136 +2212,6 @@
           "background": "",
           "events": [
             {
-              "title": "Vélez Sarsfield vs Independiente",
-              "league": "Liga Profesional",
-              "code": "AR",
-              "time": "2026-11-28 18:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 55,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Vélez Sarsfield",
-              "awayTeam": "Independiente",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11.png",
-              "imageMode": "teams",
-              "duration": 140,
-              "extraTime": 30,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "TNT Sports",
-                  "url": "https://streamxhd1.com/live1.php?stream=tntsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney29",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Instituto vs River Plate",
-              "league": "Liga Profesional",
-              "code": "AR",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 62,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Instituto",
-              "awayTeam": "River Plate",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2975.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN Premium",
-                  "url": "https://streamxhd1.com/live1.php?stream=espnpremium",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney30",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Fanatiz",
-                  "url": "https://streamxhd1.com/live1.php?stream=fanatiz1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "M Liga Campeones",
-                  "url": "https://streamxhd1.com/live1.php?stream=mligacampeones",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Rosario Central vs Barracas Central",
               "league": "Liga Profesional",
               "code": "AR",
@@ -3277,7 +2232,7 @@
               "servers": [
                 {
                   "name": "ESPN Premium",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espnpremium",
+                  "url": "https://streamxhd1.com/live1.php?stream=espnpremium",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3287,7 +2242,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney1",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3297,7 +2252,7 @@
                 },
                 {
                   "name": "FOX Deportes USA",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fox_deportes_usa",
+                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3307,7 +2262,7 @@
                 },
                 {
                   "name": "Fanatiz",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fanatiz2",
+                  "url": "https://streamxhd1.com/live1.php?stream=fanatiz2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3342,7 +2297,7 @@
               "servers": [
                 {
                   "name": "TNT Sports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tntsports",
+                  "url": "https://streamxhd1.com/live1.php?stream=tntsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3352,7 +2307,7 @@
                 },
                 {
                   "name": "ESPN",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3362,7 +2317,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney4",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3372,7 +2327,7 @@
                 },
                 {
                   "name": "FOX Deportes USA",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fox_deportes_usa",
+                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3382,7 +2337,7 @@
                 },
                 {
                   "name": "ViX",
-                  "url": "https://stream04.lat/libre/live1.php?stream=vix1",
+                  "url": "https://streamxhd1.com/live1.php?stream=vix1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3392,167 +2347,7 @@
                 },
                 {
                   "name": "Fanatiz",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fanatiz3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "WWE Survivor Series",
-          "logo": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c4754840-fe04-4592-adfb-27c3160cbb5b/dhavzs8-e4e56d78-eacc-4b31-9c39-1884a2159fdd.png/v1/fill/w_620,h_349/wwe_survivor_series_war_games_2023_logo_png_by_darkprinxewwe_dhavzs8-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MzQ5IiwicGF0aCI6Ii9mL2M0NzU0ODQwLWZlMDQtNDU5Mi1hZGZiLTI3YzMxNjBjYmI1Yi9kaGF2enM4LWU0ZTU2ZDc4LWVhY2MtNGIzMS05YzM5LTE4ODRhMjE1OWZkZC5wbmciLCJ3aWR0aCI6Ijw9NjIwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.VsG_V6VCrGHa6h-xQ1DfiF_9axrA8rhn1Qx98itNWdU",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "WarGames",
-              "league": "WWE Survivor Series",
-              "code": "WWE",
-              "time": "2026-11-28 18:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 56,
-              "image": "",
-              "logo": "",
-              "homeTeam": "",
-              "awayTeam": "",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Netflix",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento8",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Liga Honduras",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Olimpia vs Estrella Roja",
-              "league": "Liga Honduras",
-              "code": "HON",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 63,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Olimpia",
-              "awayTeam": "Estrella Roja",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/884.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132449.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Olancho vs Motagua",
-              "league": "Liga Honduras",
-              "code": "HON",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 64,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Olancho",
-              "awayTeam": "Motagua",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21583.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7242.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Choloma vs Real España",
-              "league": "Liga Honduras",
-              "code": "HON",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 65,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Choloma",
-              "awayTeam": "Real España",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11677.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7245.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 4",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento4",
+                  "url": "https://streamxhd1.com/live1.php?stream=fanatiz3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3576,71 +2371,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Atlas vs Toluca",
-              "league": "Liga MX",
-              "code": "LIGAMX",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 66,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Atlas",
-              "awayTeam": "Toluca",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/216.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Canal 5 MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudnmx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Azteca 7",
-                  "url": "https://streamxhd1.com/live1.php?stream=azteca7",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "América vs Monterrey",
               "league": "Liga MX",
@@ -3727,7 +2457,7 @@
               "servers": [
                 {
                   "name": "Prime Video",
-                  "url": "https://stream04.lat/libre/live1.php?stream=amazon1",
+                  "url": "https://streamxhd1.com/live1.php?stream=amazon1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3737,7 +2467,7 @@
                 },
                 {
                   "name": "Telemundo",
-                  "url": "https://stream04.lat/libre/live1.php?stream=telemundo",
+                  "url": "https://streamxhd1.com/live1.php?stream=telemundo",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3772,7 +2502,7 @@
               "servers": [
                 {
                   "name": "Canal 5 MX",
-                  "url": "https://stream04.lat/libre/live1.php?stream=canal5mx",
+                  "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3782,7 +2512,7 @@
                 },
                 {
                   "name": "TUDN MX",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tudnmx",
+                  "url": "https://streamxhd1.com/live1.php?stream=tudnmx",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3792,87 +2522,7 @@
                 },
                 {
                   "name": "TUDN USA",
-                  "url": "https://stream04.lat/libre/live1.php?stream=tudn_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Liga Costa Rica",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "San Carlos vs Alajuelense",
-              "league": "Liga Costa Rica",
-              "code": "CRC",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 67,
-              "image": "",
-              "logo": "",
-              "homeTeam": "San Carlos",
-              "awayTeam": "Alajuelense",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/859.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 5",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Deportivo Saprissa vs Inter San Carlos",
-              "league": "Liga Costa Rica",
-              "code": "CRC",
-              "time": "2026-11-28T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 68,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Deportivo Saprissa",
-              "awayTeam": "Inter San Carlos",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/858.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131790.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 6",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento6",
+                  "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3962,7 +2612,7 @@
               "servers": [
                 {
                   "name": "ESPN 5",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn5",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3972,7 +2622,7 @@
                 },
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney21",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney21",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4017,7 +2667,7 @@
               "servers": [
                 {
                   "name": "L1 Max",
-                  "url": "https://stream04.lat/libre/live1.php?stream=l1max",
+                  "url": "https://streamxhd1.com/live1.php?stream=l1max",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4027,7 +2677,7 @@
                 },
                 {
                   "name": "Fanatiz",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fanatiz1",
+                  "url": "https://streamxhd1.com/live1.php?stream=fanatiz1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4072,7 +2722,7 @@
               "servers": [
                 {
                   "name": "DSports",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4103,86 +2753,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Washington Wizards vs Orlando Magic",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-28T17:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 53,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Washington Wizards",
-              "awayTeam": "Orlando Magic",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney28",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "NBA League Pass 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Charlotte Hornets vs Brooklyn Nets",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-28T18:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 57,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Charlotte Hornets",
-              "awayTeam": "Brooklyn Nets",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Chicago Bulls vs Indiana Pacers",
               "league": "NBA",
@@ -4319,7 +2889,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 1",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba1",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4354,7 +2924,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba2",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4389,7 +2959,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 3",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba3",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4424,7 +2994,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 4",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba4",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4459,7 +3029,7 @@
               "servers": [
                 {
                   "name": "Prime Video",
-                  "url": "https://stream04.lat/libre/live1.php?stream=amazon2",
+                  "url": "https://streamxhd1.com/live1.php?stream=amazon2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4469,7 +3039,7 @@
                 },
                 {
                   "name": "NBA League Pass 5",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba5",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4504,7 +3074,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 6",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba6",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba6",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4539,7 +3109,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 7",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba7",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba7",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4574,7 +3144,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 8",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba8",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba8",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4609,7 +3179,7 @@
               "servers": [
                 {
                   "name": "Prime Video",
-                  "url": "https://stream04.lat/libre/live1.php?stream=amazon2",
+                  "url": "https://streamxhd1.com/live1.php?stream=amazon2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4619,7 +3189,7 @@
                 },
                 {
                   "name": "NBA League Pass 9",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba9",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba9",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4654,7 +3224,7 @@
               "servers": [
                 {
                   "name": "NBA League Pass 10",
-                  "url": "https://stream04.lat/libre/live1.php?stream=nba10",
+                  "url": "https://streamxhd1.com/live1.php?stream=nba10",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4699,7 +3269,7 @@
               "servers": [
                 {
                   "name": "DSports Plus",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsportsplus",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4734,7 +3304,7 @@
               "servers": [
                 {
                   "name": "DSports Plus",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsportsplus",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsportsplus",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4769,7 +3339,7 @@
               "servers": [
                 {
                   "name": "DSports 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports2",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4856,7 +3426,7 @@
               "servers": [
                 {
                   "name": "ESPN 4",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn4",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn4",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4908,7 +3478,7 @@
               "servers": [
                 {
                   "name": "ESPN 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn2",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4953,7 +3523,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney16",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney16",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4963,7 +3533,7 @@
                 },
                 {
                   "name": "FOX Sports 1 AR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=fox1ar",
+                  "url": "https://streamxhd1.com/live1.php?stream=fox1ar",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4973,7 +3543,7 @@
                 },
                 {
                   "name": "DAZN F1",
-                  "url": "https://stream04.lat/libre/live1.php?stream=daznf1",
+                  "url": "https://streamxhd1.com/live1.php?stream=daznf1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -4983,7 +3553,7 @@
                 },
                 {
                   "name": "Sportv 3 BR",
-                  "url": "https://stream04.lat/libre/live1.php?stream=sporttvbr3",
+                  "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5018,7 +3588,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney17",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney17",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5053,7 +3623,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney18",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney18",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5088,7 +3658,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney19",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney19",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5123,7 +3693,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney20",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney20",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5168,7 +3738,7 @@
               "servers": [
                 {
                   "name": "ESPN 5",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn5",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5220,7 +3790,7 @@
               "servers": [
                 {
                   "name": "ESPN 3",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn3",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5272,7 +3842,7 @@
               "servers": [
                 {
                   "name": "DSports 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=dsports2",
+                  "url": "https://streamxhd1.com/live1.php?stream=dsports2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5324,7 +3894,7 @@
               "servers": [
                 {
                   "name": "ESPN 5",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn5",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5334,7 +3904,7 @@
                 },
                 {
                   "name": "FOX One",
-                  "url": "https://stream04.lat/libre/live1.php?stream=foxone",
+                  "url": "https://streamxhd1.com/live1.php?stream=foxone",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5369,7 +3939,7 @@
               "servers": [
                 {
                   "name": "ESPN 7",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn7",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn7",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5404,7 +3974,7 @@
               "servers": [
                 {
                   "name": "Canal 9 MX",
-                  "url": "https://stream04.lat/libre/live1.php?stream=canal9mx",
+                  "url": "https://streamxhd1.com/live1.php?stream=canal9mx",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5439,7 +4009,7 @@
               "servers": [
                 {
                   "name": "FOX One 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=foxone2",
+                  "url": "https://streamxhd1.com/live1.php?stream=foxone2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5474,7 +4044,7 @@
               "servers": [
                 {
                   "name": "ESPN 7",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn7",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn7",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5484,7 +4054,7 @@
                 },
                 {
                   "name": "FOX One",
-                  "url": "https://stream04.lat/libre/live1.php?stream=foxone",
+                  "url": "https://streamxhd1.com/live1.php?stream=foxone",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5519,7 +4089,7 @@
               "servers": [
                 {
                   "name": "ESPN 5",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn5",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5529,7 +4099,7 @@
                 },
                 {
                   "name": "Canal 9 MX",
-                  "url": "https://stream04.lat/libre/live1.php?stream=canal9mx",
+                  "url": "https://streamxhd1.com/live1.php?stream=canal9mx",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5564,7 +4134,7 @@
               "servers": [
                 {
                   "name": "FOX One 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=foxone2",
+                  "url": "https://streamxhd1.com/live1.php?stream=foxone2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5599,7 +4169,7 @@
               "servers": [
                 {
                   "name": "ESPN 2",
-                  "url": "https://stream04.lat/libre/live1.php?stream=espn2",
+                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5651,7 +4221,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney3",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney3",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5686,7 +4256,7 @@
               "servers": [
                 {
                   "name": "Disney +",
-                  "url": "https://stream04.lat/libre/live1.php?stream=disney28",
+                  "url": "https://streamxhd1.com/live1.php?stream=disney28",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -5707,5 +4277,5 @@
       ]
     }
   ],
-  "updated": "2026-11-28 20:19:35"
+  "updated": "2026-11-28 22:43:20"
 }
