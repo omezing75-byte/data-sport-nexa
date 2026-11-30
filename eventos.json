@@ -211,71 +211,6 @@
           "flagUrl": ""
         },
         {
-          "name": "Liga MX",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Cruz Azul vs León",
-              "league": "Liga MX",
-              "code": "LIGAMX",
-              "time": "2026-11-29T22:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 52,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Cruz Azul",
-              "awayTeam": "León",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/228.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Canal 5 MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=canal5mx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN MX",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudnmx",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TUDN USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=tudn_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Liga Portugal",
           "logo": "",
           "image": "",
@@ -361,76 +296,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Croacia vs Uruguay",
-              "league": "Mundial Sub-17",
-              "code": "FIFA",
-              "time": "2026-11-30T07:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 53,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Croacia",
-              "awayTeam": "Uruguay",
-              "homeLogo": "https://flagcdn.com/w320/hr.png",
-              "awayLogo": "https://flagcdn.com/w320/uy.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "DSports",
-                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Brasil vs Mozambique",
-              "league": "Mundial Sub-17",
-              "code": "FIFA",
-              "time": "2026-11-30T08:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 54,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Brasil",
-              "awayTeam": "Mozambique",
-              "homeLogo": "https://flagcdn.com/w320/br.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/countries/500/moz.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "DSports 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=dsports2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "México vs Argentina",
               "league": "Mundial Sub-17",
@@ -728,86 +593,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Golden State Warriors vs Los Angeles Clippers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-29T20:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 50,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Golden State Warriors",
-              "awayTeam": "Los Angeles Clippers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Prime Video",
-                  "url": "https://streamxhd1.com/live1.php?stream=amazon2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "NBA League Pass 9",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba9",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Sacramento Kings vs Minnesota Timberwolves",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-11-29T21:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 51,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Sacramento Kings",
-              "awayTeam": "Minnesota Timberwolves",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 10",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba10",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Charlotte Hornets vs Washington Wizards",
               "league": "NBA",
@@ -1206,41 +991,6 @@
           "background": "",
           "events": [
             {
-              "title": "Cleveland Browns vs Las Vegas Raiders",
-              "league": "NFL",
-              "code": "NFL",
-              "time": "2026-11-29T20:20:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 49,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Cleveland Browns",
-              "awayTeam": "Las Vegas Raiders",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Tampa Bay Buccaneers vs Carolina Panthers",
               "league": "NFL",
               "code": "NFL",
@@ -1456,5 +1206,5 @@
       ]
     }
   ],
-  "updated": "2026-11-29 22:29:14"
+  "updated": "2026-11-30 11:28:23"
 }
