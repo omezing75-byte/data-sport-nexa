@@ -6,96 +6,16 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Liga Arabia Saudita",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Al Nassr vs Al Qadsiah",
-              "league": "Liga Arabia Saudita",
-              "code": "ARA",
-              "time": "2026-12-04 12:30",
-              "timezone": "America/Lima",
-              "agendaOrder": 8,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Al Nassr",
-              "awayTeam": "Al Qadsiah",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Superliga Turquía",
           "logo": "",
           "image": "",
           "background": "",
           "events": [
             {
-              "title": "Galatasaray vs Rizespor",
-              "league": "Superliga Turquía",
-              "code": "TUR",
-              "time": "2026-12-04T12:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 7,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Galatasaray",
-              "awayTeam": "Rizespor",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney7",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Istanbul Basaksehir vs Fenerbahçe",
               "league": "Superliga Turquía",
               "code": "TUR",
-              "time": "2026-12-05T11:00:00-05:00",
+              "time": "2026-12-05 11:00",
               "timezone": "America/Lima",
               "agendaOrder": 50,
               "image": "",
@@ -136,86 +56,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Arminia Bielefeld vs Dynamo Dresden",
-              "league": "2. Bundesliga",
-              "code": "ALE",
-              "time": "2026-12-04T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 9,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Arminia Bielefeld",
-              "awayTeam": "Dynamo Dresden",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Sports 2 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox2ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney8",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Energie Cottbus vs Osnabrück",
-              "league": "2. Bundesliga",
-              "code": "ALE",
-              "time": "2026-12-04T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 10,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Energie Cottbus",
-              "awayTeam": "Osnabrück",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/123.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney9",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Hannover 96 vs Hertha Berlin",
               "league": "2. Bundesliga",
@@ -261,61 +101,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Bayern Munich vs Paderborn",
-              "league": "Bundesliga",
-              "code": "ALE",
-              "time": "2026-12-04T14:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 11,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Bayern Munich",
-              "awayTeam": "Paderborn",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney10",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Universo",
-                  "url": "https://streamxhd1.com/live1.php?stream=universo",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Bayer Leverkusen vs Borussia Mönchengladbach",
               "league": "Bundesliga",
@@ -537,51 +322,6 @@
           "background": "",
           "events": [
             {
-              "title": "Toulouse vs PSG",
-              "league": "Ligue 1",
-              "code": "FRA",
-              "time": "2026-12-04T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 12,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Toulouse",
-              "awayTeam": "PSG",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney11",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Lille vs Auxerre",
               "league": "Ligue 1",
               "code": "FRA",
@@ -767,41 +507,6 @@
           "background": "",
           "events": [
             {
-              "title": "Bologna vs Roma",
-              "league": "Serie A",
-              "code": "IT",
-              "time": "2026-12-04T14:45:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 13,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Bologna",
-              "awayTeam": "Roma",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney12",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Monza vs Como",
               "league": "Serie A",
               "code": "IT",
@@ -986,71 +691,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Alavés vs Espanyol",
-              "league": "LaLiga",
-              "code": "ES",
-              "time": "2026-12-04T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 14,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Alavés",
-              "awayTeam": "Espanyol",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney13",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN Deportes",
-                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN +",
-                  "url": "https://streamxhd1.com/live1.php?stream=espnplus1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Racing Santander vs Deportivo La Coruña",
               "league": "LaLiga",
@@ -1292,51 +932,6 @@
           "background": "",
           "events": [
             {
-              "title": "Sheffield United vs West Ham",
-              "league": "Championship",
-              "code": "ENG",
-              "time": "2026-12-04T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 15,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Sheffield United",
-              "awayTeam": "West Ham",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Sports 2 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox2ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney14",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Bolton vs Blackburn Rovers",
               "league": "Championship",
               "code": "ENG",
@@ -1427,41 +1022,6 @@
           "background": "",
           "events": [
             {
-              "title": "Sporting Lisboa vs Marítimo",
-              "league": "Liga Portugal",
-              "code": "POR",
-              "time": "2026-12-04 15:15",
-              "timezone": "America/Lima",
-              "agendaOrder": 16,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Sporting Lisboa",
-              "awayTeam": "Marítimo",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "DSports 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=dsports2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Nacional vs Benfica",
               "league": "Liga Portugal",
               "code": "POR",
@@ -1542,76 +1102,6 @@
           "background": "",
           "events": [
             {
-              "title": "Olimpia vs Sportivo San Lorenzo",
-              "league": "Liga Paraguay",
-              "code": "LIGAPY",
-              "time": "2026-12-04T15:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 17,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Olimpia",
-              "awayTeam": "Sportivo San Lorenzo",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2675.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17671.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Tigo Sports",
-                  "url": "https://streamxhd1.com/live1.php?stream=tigo1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Guaraní vs Sportivo Trinidense",
-              "league": "Liga Paraguay",
-              "code": "LIGAPY",
-              "time": "2026-12-04T18:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 20,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Guaraní",
-              "awayTeam": "Sportivo Trinidense",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7385.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7466.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Tigo Sports",
-                  "url": "https://streamxhd1.com/live1.php?stream=tigo1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "2 de Mayo vs Nacional",
               "league": "Liga Paraguay",
               "code": "LIGAPY",
@@ -1668,51 +1158,6 @@
                 {
                   "name": "Tigo Sports 1",
                   "url": "https://streamxhd1.com/live1.php?stream=tigo1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Torneo BetPlay",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Envigado vs Real Cartagena | Final Ascenso Ida",
-              "league": "Torneo BetPlay",
-              "code": "COL",
-              "time": "2026-12-04T16:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 18,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Envigado",
-              "awayTeam": "Real Cartagena",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5481.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5479.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Win Sports +",
-                  "url": "https://streamxhd1.com/live1.php?stream=winplus",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -3360,41 +2805,6 @@
           "background": "",
           "events": [
             {
-              "title": "Adam Azim vs Gabriel Gollaz",
-              "league": "ESPN KnockOut",
-              "code": "BOXEO",
-              "time": "2026-12-04 16:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 19,
-              "image": "",
-              "logo": "",
-              "homeTeam": "",
-              "awayTeam": "",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 240,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 4",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Daniel Garrido García vs José García Rodríguez",
               "league": "ESPN KnockOut",
               "code": "BOXEO",
@@ -3668,5 +3078,5 @@
       ]
     }
   ],
-  "updated": "2026-12-04 13:52:28"
+  "updated": "2026-12-04 20:25:37"
 }
