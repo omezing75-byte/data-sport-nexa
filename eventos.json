@@ -17,7 +17,7 @@
               "code": "CHA",
               "time": "2026-12-08 12:45",
               "timezone": "America/Lima",
-              "agendaOrder": 22,
+              "agendaOrder": 1,
               "image": "",
               "logo": "",
               "homeTeam": "Villarreal",
@@ -77,12 +77,57 @@
               "awayCountryCode": ""
             },
             {
+              "title": "Napoli vs Club Brujas",
+              "league": "UEFA Champions League",
+              "code": "CHA",
+              "time": "2026-12-08 15:00",
+              "timezone": "America/Lima",
+              "agendaOrder": 3,
+              "image": "",
+              "logo": "",
+              "homeTeam": "Napoli",
+              "awayTeam": "Club Brujas",
+              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+              "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/mz8y0q1771129880.png/medium",
+              "imageMode": "teams",
+              "duration": 130,
+              "extraTime": 0,
+              "status": "",
+              "note": "",
+              "servers": [
+                {
+                  "name": "Disney +",
+                  "url": "https://stream04.lat/libre/live1.php?stream=disney7",
+                  "type": "iframe",
+                  "quality": "",
+                  "active": true,
+                  "languages": [],
+                  "customLanguages": "",
+                  "channelLogo": ""
+                },
+                {
+                  "name": "ESPN 4",
+                  "url": "https://stream04.lat/libre/live1.php?stream=espn4",
+                  "type": "iframe",
+                  "quality": "",
+                  "active": true,
+                  "languages": [],
+                  "customLanguages": "",
+                  "channelLogo": ""
+                }
+              ],
+              "flagCode": "",
+              "flagUrl": "",
+              "homeCountryCode": "",
+              "awayCountryCode": ""
+            },
+            {
               "title": "Viking vs Feyenoord",
               "league": "UEFA Champions League",
               "code": "CHA",
               "time": "2026-12-08T12:45:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 23,
+              "agendaOrder": 2,
               "image": "",
               "logo": "",
               "homeTeam": "Viking",
@@ -137,7 +182,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 24,
+              "agendaOrder": 4,
               "image": "",
               "logo": "",
               "homeTeam": "Barcelona",
@@ -202,7 +247,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 25,
+              "agendaOrder": 5,
               "image": "",
               "logo": "",
               "homeTeam": "Manchester United",
@@ -257,7 +302,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 26,
+              "agendaOrder": 6,
               "image": "",
               "logo": "",
               "homeTeam": "Bayern Munich",
@@ -312,7 +357,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 27,
+              "agendaOrder": 7,
               "image": "",
               "logo": "",
               "homeTeam": "Aston Villa",
@@ -367,7 +412,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 28,
+              "agendaOrder": 8,
               "image": "",
               "logo": "",
               "homeTeam": "Roma",
@@ -412,7 +457,7 @@
               "code": "CHA",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 29,
+              "agendaOrder": 9,
               "image": "",
               "logo": "",
               "homeTeam": "AEK Atenas",
@@ -467,7 +512,7 @@
               "code": "ENG",
               "time": "2026-12-08T15:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 30,
+              "agendaOrder": 10,
               "image": "",
               "logo": "",
               "homeTeam": "West Ham",
@@ -512,7 +557,7 @@
               "code": "COL",
               "time": "2026-12-08T17:45:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 31,
+              "agendaOrder": 11,
               "image": "",
               "logo": "",
               "homeTeam": "Real Cartagena",
@@ -567,7 +612,7 @@
               "code": "PE",
               "time": "2026-12-08T18:00:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 32,
+              "agendaOrder": 12,
               "image": "",
               "logo": "",
               "homeTeam": "Universitario",
@@ -612,7 +657,7 @@
               "code": "COL",
               "time": "2026-12-08 20:15",
               "timezone": "America/Lima",
-              "agendaOrder": 34,
+              "agendaOrder": 14,
               "image": "",
               "logo": "",
               "homeTeam": "Millonarios",
@@ -659,7 +704,7 @@
               "code": "COL",
               "time": "2026-12-08T20:15:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 35,
+              "agendaOrder": 15,
               "image": "",
               "logo": "",
               "homeTeam": "América de Cali",
@@ -700,121 +745,6 @@
       "icon": "🏀",
       "leagues": [
         {
-          "name": "NBA",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Charlotte Hornets vs Toronto Raptors",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-07T19:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 17,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Charlotte Hornets",
-              "awayTeam": "Toronto Raptors",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Brooklyn Nets vs Chicago Bulls",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-07T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 18,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Brooklyn Nets",
-              "awayTeam": "Chicago Bulls",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Golden State Warriors vs New Orleans Pelicans",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-07T20:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 19,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Golden State Warriors",
-              "awayTeam": "New Orleans Pelicans",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 4",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "NBA Cup",
           "logo": "",
           "image": "",
@@ -826,7 +756,7 @@
               "code": "NBA",
               "time": "2026-12-08 19:00",
               "timezone": "America/Lima",
-              "agendaOrder": 33,
+              "agendaOrder": 13,
               "image": "",
               "logo": "",
               "homeTeam": "Boston Celtics",
@@ -871,7 +801,7 @@
               "code": "NBA",
               "time": "2026-12-08T21:30:00-05:00",
               "timezone": "America/Lima",
-              "agendaOrder": 36,
+              "agendaOrder": 16,
               "image": "",
               "logo": "",
               "homeTeam": "San Antonio Spurs",
@@ -915,111 +845,7 @@
           "flagUrl": ""
         }
       ]
-    },
-    {
-      "id": "nfl",
-      "name": "American Football",
-      "icon": "🏈",
-      "leagues": [
-        {
-          "name": "NFL",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Dallas Cowboys vs Seattle Seahawks",
-              "league": "NFL",
-              "code": "NFL",
-              "time": "2026-12-07T20:15:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 20,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Dallas Cowboys",
-              "awayTeam": "Seattle Seahawks",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        }
-      ]
-    },
-    {
-      "id": "hockey",
-      "name": "Hockey",
-      "icon": "🏒",
-      "leagues": [
-        {
-          "name": "NHL",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Washington Capitals vs Vancouver Canucks",
-              "league": "NHL",
-              "code": "NHL",
-              "time": "2026-12-07 21:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 21,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Washington Capitals",
-              "awayTeam": "Vancouver Canucks",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/wsh.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/van.png",
-              "imageMode": "teams",
-              "duration": 160,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney7",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        }
-      ]
     }
   ],
-  "updated": "2026-12-07 22:15:41"
+  "updated": "2026-12-08 14:45:46"
 }
