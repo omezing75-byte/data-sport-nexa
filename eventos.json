@@ -6,166 +6,6 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Serie A",
-          "logo": "https://upload.wikimedia.org/wikipedia/en/a/ab/Serie_A_ENILIVE_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Fiorentina vs Cagliari",
-              "league": "Serie A",
-              "code": "IT",
-              "time": "2026-12-07 14:45",
-              "timezone": "America/Lima",
-              "agendaOrder": 12,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Fiorentina",
-              "awayTeam": "Cagliari",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney4",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "LaLiga",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/5/54/LaLiga_EA_Sports_2023_Vertical_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Sevilla vs Málaga",
-              "league": "LaLiga",
-              "code": "ES",
-              "time": "2026-12-07T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 13,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Sevilla",
-              "awayTeam": "Málaga",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Dsports Global",
-                  "url": "https://streamxhd.click/channel/?id=dsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "DSports",
-                  "url": "https://streamxhd1.com/live1.php?stream=dsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Dsports PE",
-                  "url": "https://streamxhd1.com/live1.php?stream=dsportspe",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN Deportes",
-                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN +",
-                  "url": "https://streamxhd1.com/live1.php?stream=espnplus1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Premier Sports 1 Global",
-                  "url": "https://streamxhd.click/channel/?id=ps1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "UEFA Champions League",
           "logo": "https://upload.wikimedia.org/wikipedia/en/f/f5/UEFA_Champions_League.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
           "image": "",
@@ -175,7 +15,7 @@
               "title": "Villarreal vs Sabah",
               "league": "UEFA Champions League",
               "code": "CHA",
-              "time": "2026-12-08T12:45:00-05:00",
+              "time": "2026-12-08 12:45",
               "timezone": "America/Lima",
               "agendaOrder": 22,
               "image": "",
@@ -866,41 +706,6 @@
           "background": "",
           "events": [
             {
-              "title": "Miami Heat vs Indiana Pacers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-07T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 14,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Miami Heat",
-              "awayTeam": "Indiana Pacers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Charlotte Hornets vs Toronto Raptors",
               "league": "NBA",
               "code": "NBA",
@@ -1019,7 +824,7 @@
               "title": "Boston Celtics vs Atlanta Hawks",
               "league": "NBA Cup",
               "code": "NBA",
-              "time": "2026-12-08T19:00:00-05:00",
+              "time": "2026-12-08 19:00",
               "timezone": "America/Lima",
               "agendaOrder": 33,
               "image": "",
@@ -1208,111 +1013,6 @@
               "flagUrl": "",
               "homeCountryCode": "",
               "awayCountryCode": ""
-            },
-            {
-              "title": "Colorado Avalanche vs New York Islanders",
-              "league": "NHL",
-              "code": "NHL",
-              "time": "2026-12-07T13:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 11,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Colorado Avalanche",
-              "awayTeam": "New York Islanders",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/col.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyi.png",
-              "imageMode": "teams",
-              "duration": 160,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Columbus Blue Jackets vs Tampa Bay Lightning",
-              "league": "NHL",
-              "code": "NHL",
-              "time": "2026-12-07T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 15,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Columbus Blue Jackets",
-              "awayTeam": "Tampa Bay Lightning",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/tb.png",
-              "imageMode": "teams",
-              "duration": 160,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "New Jersey Devils vs New York Rangers",
-              "league": "NHL",
-              "code": "NHL",
-              "time": "2026-12-07T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 16,
-              "image": "",
-              "logo": "",
-              "homeTeam": "New Jersey Devils",
-              "awayTeam": "New York Rangers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
-              "imageMode": "teams",
-              "duration": 160,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney6",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
             }
           ],
           "flagCode": "",
@@ -1321,5 +1021,5 @@
       ]
     }
   ],
-  "updated": "2026-12-07 14:54:15"
+  "updated": "2026-12-07 22:15:41"
 }
