@@ -6,126 +6,11 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Liga Arabia Saudita",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Al Hilal vs Abha",
-              "league": "Liga Arabia Saudita",
-              "code": "ARA",
-              "time": "2026-12-17 11:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 34,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Al Hilal",
-              "awayTeam": "Abha",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Copa del Rey",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Copa_del_Rey_logo_%282021%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Cádiz vs Sporting Gijón",
-              "league": "Copa del Rey",
-              "code": "ES",
-              "time": "2026-12-17T13:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 35,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Cádiz",
-              "awayTeam": "Sporting Gijón",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3842.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "FC Andorra vs Tenerife",
-              "league": "Copa del Rey",
-              "code": "ES",
-              "time": "2026-12-17T13:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 36,
-              "image": "",
-              "logo": "",
-              "homeTeam": "FC Andorra",
-              "awayTeam": "Tenerife",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Real Ávila vs Real Madrid",
               "league": "Copa del Rey",
@@ -250,7 +135,7 @@
               "title": "Fleetwood Town vs Everton",
               "league": "Carabao Cup",
               "code": "ENG",
-              "time": "2026-12-17T15:00:00-05:00",
+              "time": "2026-12-17 15:00",
               "timezone": "America/Lima",
               "agendaOrder": 39,
               "image": "",
@@ -323,61 +208,6 @@
                 {
                   "name": "Evento 1",
                   "url": "https://streamxhd1.com/live1.php?stream=evento1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "CONMEBOL Copa Libertadores y Sudamericana 2027",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Sorteo",
-              "league": "CONMEBOL Copa Libertadores y Sudamericana 2027",
-              "code": "LIB",
-              "time": "2026-12-17T10:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 33,
-              "image": "",
-              "logo": "",
-              "homeTeam": "",
-              "awayTeam": "",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2139,5 +1969,5 @@
       ]
     }
   ],
-  "updated": "2026-12-17 08:20:32"
+  "updated": "2026-12-17 15:26:20"
 }
