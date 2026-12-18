@@ -6,126 +6,16 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Superliga Turquía",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Kasımpaşa vs Fenerbahçe",
-              "league": "Superliga Turquía",
-              "code": "TUR",
-              "time": "2026-12-18 12:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 63,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Kasımpaşa",
-              "awayTeam": "Fenerbahçe",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Serie A",
           "logo": "https://upload.wikimedia.org/wikipedia/en/a/ab/Serie_A_ENILIVE_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
           "image": "",
           "background": "",
           "events": [
             {
-              "title": "Frosinone vs Lazio",
-              "league": "Serie A",
-              "code": "IT",
-              "time": "2026-12-18T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 64,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Frosinone",
-              "awayTeam": "Lazio",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney +",
-                  "url": "https://streamxhd1.com/live1.php?stream=disney2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 2 AR",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn2ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Universo",
-                  "url": "https://streamxhd1.com/live1.php?stream=universo",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Lecce vs Inter de Milán",
               "league": "Serie A",
               "code": "IT",
-              "time": "2026-12-18T14:45:00-05:00",
+              "time": "2026-12-18 14:45",
               "timezone": "America/Lima",
               "agendaOrder": 66,
               "image": "",
@@ -433,111 +323,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Dallas Mavericks vs Philadelphia 76ers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-17T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 59,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Dallas Mavericks",
-              "awayTeam": "Philadelphia 76ers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Portland Trail Blazers vs Indiana Pacers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-17T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 60,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Portland Trail Blazers",
-              "awayTeam": "Indiana Pacers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 2",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Atlanta Hawks vs Denver Nuggets",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-17T21:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 62,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Atlanta Hawks",
-              "awayTeam": "Denver Nuggets",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 3",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Utah Jazz vs Boston Celtics",
               "league": "NBA",
@@ -975,58 +760,6 @@
       ]
     },
     {
-      "id": "nfl",
-      "name": "American Football",
-      "icon": "🏈",
-      "leagues": [
-        {
-          "name": "NFL",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "San Francisco 49ers vs Los Angeles Chargers",
-              "league": "NFL",
-              "code": "NFL",
-              "time": "2026-12-17 20:15",
-              "timezone": "America/Lima",
-              "agendaOrder": 61,
-              "image": "",
-              "logo": "",
-              "homeTeam": "San Francisco 49ers",
-              "awayTeam": "Los Angeles Chargers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 5",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        }
-      ]
-    },
-    {
       "id": "boxing",
       "name": "Boxing",
       "icon": "🥊",
@@ -1089,5 +822,5 @@
       ]
     }
   ],
-  "updated": "2026-12-17 20:30:37"
+  "updated": "2026-12-18 16:36:48"
 }
