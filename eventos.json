@@ -6,51 +6,6 @@
       "icon": "⚽",
       "leagues": [
         {
-          "name": "Copa Portugal",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Benfica vs Tondela",
-              "league": "Copa Portugal",
-              "code": "POR",
-              "time": "2026-12-17 15:45",
-              "timezone": "America/Lima",
-              "agendaOrder": 58,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Benfica",
-              "awayTeam": "Tondela",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12706.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Evento 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=evento1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "Superliga Turquía",
           "logo": "",
           "image": "",
@@ -60,7 +15,7 @@
               "title": "Kasımpaşa vs Fenerbahçe",
               "league": "Superliga Turquía",
               "code": "TUR",
-              "time": "2026-12-18T12:00:00-05:00",
+              "time": "2026-12-18 12:00",
               "timezone": "America/Lima",
               "agendaOrder": 63,
               "image": "",
@@ -1034,7 +989,7 @@
               "title": "San Francisco 49ers vs Los Angeles Chargers",
               "league": "NFL",
               "code": "NFL",
-              "time": "2026-12-17T20:15:00-05:00",
+              "time": "2026-12-17 20:15",
               "timezone": "America/Lima",
               "agendaOrder": 61,
               "image": "",
@@ -1052,16 +1007,6 @@
                 {
                   "name": "ESPN 5",
                   "url": "https://streamxhd1.com/live1.php?stream=espn5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Prime Video 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=amazon1",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -1144,5 +1089,5 @@
       ]
     }
   ],
-  "updated": "2026-12-17 17:11:43"
+  "updated": "2026-12-17 20:30:37"
 }
