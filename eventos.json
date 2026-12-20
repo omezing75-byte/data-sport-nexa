@@ -12,51 +12,6 @@
           "background": "",
           "events": [
             {
-              "title": "Roma vs Juventus",
-              "league": "Serie A",
-              "code": "IT",
-              "time": "2026-12-19 14:45",
-              "timezone": "America/Lima",
-              "agendaOrder": 10,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Roma",
-              "awayTeam": "Juventus",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=disney19",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN 3",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Atalanta vs Napoli",
               "league": "Serie A",
               "code": "IT",
@@ -282,41 +237,6 @@
           "background": "",
           "events": [
             {
-              "title": "RB Leipzig vs Borussia Dortmund",
-              "league": "Bundesliga",
-              "code": "ALE",
-              "time": "2026-12-19T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 5,
-              "image": "",
-              "logo": "",
-              "homeTeam": "RB Leipzig",
-              "awayTeam": "Borussia Dortmund",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=disney18",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Freiburg vs Stuttgart",
               "league": "Bundesliga",
               "code": "ALE",
@@ -442,41 +362,6 @@
           "background": "",
           "events": [
             {
-              "title": "Bochum vs Magdeburg",
-              "league": "2. Bundesliga",
-              "code": "ALE",
-              "time": "2026-12-19T14:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 9,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Bochum",
-              "awayTeam": "Magdeburg",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10382.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Sports AR",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=fox1ar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Heidenheim vs Eintracht Braunschweig",
               "league": "2. Bundesliga",
               "code": "ALE",
@@ -591,71 +476,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Liverpool vs Tottenham Hotspur",
-              "league": "Premier League",
-              "code": "ENG",
-              "time": "2026-12-19T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 6,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Liverpool",
-              "awayTeam": "Tottenham Hotspur",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=disney17",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN AR",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espnar",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Telemundo",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=telemundo",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Sunderland vs Crystal Palace",
               "league": "Premier League",
@@ -866,116 +686,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Osasuna vs Villarreal",
-              "league": "LaLiga",
-              "code": "ES",
-              "time": "2026-12-19T12:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 7,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Osasuna",
-              "awayTeam": "Villarreal",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "DSports",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=dsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "DSports PE",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Barcelona vs Real Sociedad",
-              "league": "LaLiga",
-              "code": "ES",
-              "time": "2026-12-19T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 11,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Barcelona",
-              "awayTeam": "Real Sociedad",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Disney+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=disney20",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN Deportes",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espndeportes",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espnplus1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Rayo Vallecano vs Málaga",
               "league": "LaLiga",
@@ -1402,41 +1112,6 @@
           "background": "",
           "events": [
             {
-              "title": "Saint-Pierre Milizac vs PSG",
-              "league": "Copa de Francia",
-              "code": "FRA",
-              "time": "2026-12-19T15:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 12,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Saint-Pierre Milizac",
-              "awayTeam": "PSG",
-              "homeLogo": "https://upload.wikimedia.org/wikipedia/fr/b/be/Logo_Saint-Pierre_Milizac_Pays_Iroise_-_2021.svg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Win Sports +",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=winplus",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Castanet vs Olympique Marsella",
               "league": "Copa de Francia",
               "code": "FRA",
@@ -1528,136 +1203,6 @@
                 {
                   "name": "Win Sports +",
                   "url": "https://streamxhd1.com/live1.php?stream=winplus",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Trofeo de Campeones",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "River Plate vs Belgrano",
-              "league": "Trofeo de Campeones",
-              "code": "AR",
-              "time": "2026-12-19T17:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 14,
-              "image": "",
-              "logo": "",
-              "homeTeam": "River Plate",
-              "awayTeam": "Belgrano",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 5",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "ESPN Premium",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espnpremium",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "TNT Sports",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=tntsports",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "Disney+",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=disney21",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                },
-                {
-                  "name": "VIX +",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=vix1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
-          "name": "Copa Colombia",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Once Caldas vs América de Cali",
-              "league": "Copa Colombia",
-              "code": "COL",
-              "time": "2026-12-19T18:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 15,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Once Caldas",
-              "awayTeam": "América de Cali",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
-              "imageMode": "teams",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "Win Sports +",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=winplus",
                   "type": "iframe",
                   "quality": "",
                   "active": true,
@@ -2831,41 +2376,6 @@
           "background": "",
           "events": [
             {
-              "title": "Anthony Cacace vs Nick Ball",
-              "league": "Boxeo",
-              "code": "BOX",
-              "time": "2026-12-19T14:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 8,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Anthony Cacace",
-              "awayTeam": "Nick Ball",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 240,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 2",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Adrián Curiel vs Pedro Guevara",
               "league": "Boxeo",
               "code": "BOX",
@@ -2917,41 +2427,6 @@
           "image": "",
           "background": "",
           "events": [
-            {
-              "title": "Seattle Seahawks vs Philadelphia Eagles",
-              "league": "NFL",
-              "code": "NFL",
-              "time": "2026-12-19T17:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 13,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Seattle Seahawks",
-              "awayTeam": "Philadelphia Eagles",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 3",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=espn3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
             {
               "title": "Chicago Bears vs Buffalo Bills",
               "league": "NFL",
@@ -3239,5 +2714,5 @@
       ]
     }
   ],
-  "updated": "2026-12-19 14:18:37"
+  "updated": "2026-12-19 20:40:16"
 }
