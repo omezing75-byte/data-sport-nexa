@@ -439,76 +439,6 @@
           "background": "",
           "events": [
             {
-              "title": "Indiana Pacers vs Los Angeles Lakers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-21T22:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 19,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Indiana Pacers",
-              "awayTeam": "Los Angeles Lakers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 9",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba9",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Denver Nuggets vs Los Angeles Clippers",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-21T22:30:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 20,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Denver Nuggets",
-              "awayTeam": "Los Angeles Clippers",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 10",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba10",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Toronto Raptors vs Washington Wizards",
               "league": "NBA",
               "code": "NBA",
@@ -707,5 +637,5 @@
       ]
     }
   ],
-  "updated": "2026-12-22 00:12:45"
+  "updated": "2026-12-22 12:04:00"
 }
