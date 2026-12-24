@@ -12,115 +12,10 @@
           "background": "",
           "events": [
             {
-              "title": "Detroit Pistons vs Atlanta Hawks",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-23 19:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 7,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Detroit Pistons",
-              "awayTeam": "Atlanta Hawks",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 1",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=nba1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Charlotte Hornets vs Orlando Magic",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-23T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 8,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Charlotte Hornets",
-              "awayTeam": "Orlando Magic",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 2",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=nba2",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
-              "title": "Cleveland Cavaliers vs Washington Wizards",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-23T19:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 9,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Cleveland Cavaliers",
-              "awayTeam": "Washington Wizards",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 3",
-                  "url": "https://stream04.xyz/libre/live1.php?stream=nba3",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Portland Trail Blazers vs Boston Celtics",
               "league": "NBA",
               "code": "NBA",
-              "time": "2026-12-23T19:30:00-05:00",
+              "time": "2026-12-23 19:30",
               "timezone": "America/Lima",
               "agendaOrder": 10,
               "image": "",
@@ -640,5 +535,5 @@
       ]
     }
   ],
-  "updated": "2026-12-23 18:18:35"
+  "updated": "2026-12-23 22:09:43"
 }
