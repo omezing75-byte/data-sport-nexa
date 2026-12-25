@@ -6,51 +6,6 @@
       "icon": "🏀",
       "leagues": [
         {
-          "name": "New Mexico Bowl",
-          "logo": "https://upload.wikimedia.org/wikipedia/en/7/7a/New_Mexico_Bowl_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Wyoming vs Tulane",
-              "league": "New Mexico Bowl",
-              "code": "NCAA",
-              "time": "2026-12-24 14:30",
-              "timezone": "America/Lima",
-              "agendaOrder": 1,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Wyoming",
-              "awayTeam": "Tulane",
-              "homeLogo": "https://upload.wikimedia.org/wikipedia/en/d/d2/Wyoming_Wildcatters_logo.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-              "awayLogo": "https://upload.wikimedia.org/wikipedia/en/2/28/Tulane_Green_Wave_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN Deportes",
-                  "url": "https://streamxhd1.com/live1.php?stream=espndeportes",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        },
-        {
           "name": "NBA",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
           "image": "",
@@ -60,7 +15,7 @@
               "title": "San Antonio Spurs vs New York Knicks",
               "league": "NBA",
               "code": "NBA",
-              "time": "2026-12-25T12:00:00-05:00",
+              "time": "2026-12-25 12:00",
               "timezone": "America/Lima",
               "agendaOrder": 3,
               "image": "",
@@ -405,5 +360,5 @@
       ]
     }
   ],
-  "updated": "2026-12-24 13:51:28"
+  "updated": "2026-12-24 19:38:43"
 }
