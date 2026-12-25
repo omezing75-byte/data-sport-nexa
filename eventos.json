@@ -204,41 +204,6 @@
           "background": "",
           "events": [
             {
-              "title": "Houston Texans vs Philadelphia Eagles",
-              "league": "NFL",
-              "code": "NFL",
-              "time": "2026-12-24 20:15",
-              "timezone": "America/Lima",
-              "agendaOrder": 2,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Houston Texans",
-              "awayTeam": "Philadelphia Eagles",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "ESPN 5",
-                  "url": "https://streamxhd1.com/live1.php?stream=espn5",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Buffalo Bills vs Denver Broncos",
               "league": "NFL",
               "code": "NFL",
@@ -360,5 +325,5 @@
       ]
     }
   ],
-  "updated": "2026-12-24 19:38:43"
+  "updated": "2026-12-25 11:47:47"
 }
