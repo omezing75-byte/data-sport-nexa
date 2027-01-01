@@ -12,54 +12,19 @@
           "background": "",
           "events": [
             {
-              "title": "San Antonio Spurs vs Charlotte Hornets",
-              "league": "NBA",
-              "code": "NBA",
-              "time": "2026-12-31 13:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 9,
-              "image": "",
-              "logo": "",
-              "homeTeam": "San Antonio Spurs",
-              "awayTeam": "Charlotte Hornets",
-              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-              "imageMode": "teams",
-              "duration": 180,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "NBA League Pass 1",
-                  "url": "https://streamxhd1.com/live1.php?stream=nba1",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            },
-            {
               "title": "Milwaukee Bucks vs Atlanta Hawks",
               "league": "NBA",
               "code": "NBA",
-              "time": "2026-12-31T15:00:00-05:00",
+              "time": "2026-12-31 15:00",
               "timezone": "America/Lima",
               "agendaOrder": 10,
               "image": "",
               "logo": "",
               "homeTeam": "Milwaukee Bucks",
               "awayTeam": "Atlanta Hawks",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
+              "homeLogo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+              "awayLogo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+              "imageMode": "teams",
               "duration": 180,
               "extraTime": 0,
               "status": "",
@@ -343,58 +308,6 @@
       ]
     },
     {
-      "id": "football",
-      "name": "Football",
-      "icon": "⚽",
-      "leagues": [
-        {
-          "name": "Saudi Pro League",
-          "logo": "",
-          "image": "",
-          "background": "",
-          "events": [
-            {
-              "title": "Al Ittihad vs Al Taawoun",
-              "league": "Saudi Pro League",
-              "code": "ARA",
-              "time": "2026-12-31T12:00:00-05:00",
-              "timezone": "America/Lima",
-              "agendaOrder": 8,
-              "image": "",
-              "logo": "",
-              "homeTeam": "Al Ittihad",
-              "awayTeam": "Al Taawoun",
-              "homeLogo": "",
-              "awayLogo": "",
-              "imageMode": "",
-              "duration": 130,
-              "extraTime": 0,
-              "status": "",
-              "note": "",
-              "servers": [
-                {
-                  "name": "FOX Deportes USA",
-                  "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
-                  "type": "iframe",
-                  "quality": "",
-                  "active": true,
-                  "languages": [],
-                  "customLanguages": "",
-                  "channelLogo": ""
-                }
-              ],
-              "flagCode": "",
-              "flagUrl": "",
-              "homeCountryCode": "",
-              "awayCountryCode": ""
-            }
-          ],
-          "flagCode": "",
-          "flagUrl": ""
-        }
-      ]
-    },
-    {
       "id": "nfl",
       "name": "American Football",
       "icon": "🏈",
@@ -509,5 +422,5 @@
       ]
     }
   ],
-  "updated": "2026-12-31 13:24:11"
+  "updated": "2026-12-31 17:24:42"
 }
